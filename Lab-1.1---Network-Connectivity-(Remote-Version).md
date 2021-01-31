@@ -1,3 +1,11 @@
+Lab details:
+
+For this Lab, I used some IP related commands to get information on my network, my connection, and details on other public domains.
+
+I didn't come across any issue for this lab.
+
+
+
 # Commands
 
 ## `ipconfig`
