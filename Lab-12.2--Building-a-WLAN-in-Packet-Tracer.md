@@ -1,0 +1,9 @@
+## Problems I came across with the Lab
+
+The biggest issue I came across was when I had to connect Laptop 2 to the Webserver. I configured everything right (assigned the right IP address, subnet mask, and default gateway according to the table), and yet for some reason, I was having no success. I tried changing the ports to see if that would make a difference (switch the connection ports on router0 from fa 0/0 to 0/1 and vice versa), that did nothing. Being stumped, I thought I would just go outside and take a bit of a break, and then hopefully by then, I'll have something in mind. I came back and did a quick test and for some reason, it ended up working. The only explanation I have is that I guess I didn't give it enough time(?). I did multiple pings from the laptop2 to the webserver prior to me taking a short break and that did nothing.
+
+![deliverable2](https://user-images.githubusercontent.com/70912131/115845708-cc1d0380-a429-11eb-9a64-77b320afef47.PNG)
+
+Something that I found to be quite funny was that I completely forgot what passphrase meant and had to look it up. Once I found out what it was (which is: "A passphrase is similar to a password. However, a password generally refers to something used to authenticate or log into a system. A password generally refers to a secret used to protect an encryption key. Commonly, an actual encryption key is derived from the passphrase and used to encrypt the protected resource" [Source](https://www.ssh.com/academy/ssh/passphrase)), I felt pretty stupid.
+
+Besides that though, I didn't have any trouble with the newer elements of the project such as setting up a wireless router as well as the laptops.
